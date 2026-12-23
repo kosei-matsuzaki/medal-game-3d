@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 646" width="360" height="646" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>GOLD RUSH のアプリケーション構成</title>
+<defs><marker id="gold-rush-arch-app-ah" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path class="d-head" d="M0,0.5 L7.5,4 L0,7.5 z" fill="#9aa2b0"/></marker></defs>
+<rect class="d-bg" width="360" height="646" fill="#0f1116"/>
+<rect class="d-frame" x="8" y="10" width="344" height="620" fill="#0a0b0e" stroke="#232733"/>
+<text class="d-frame-label" x="342" y="25" text-anchor="end" font-size="12" fill="#6b7382">ブラウザの中</text>
+<text class="d-tier" x="20" y="44" font-size="12" fill="#6b7382">入力・表示</text>
+<rect class="d-box" x="20.0" y="52" width="156.0" height="46" fill="#151820" stroke="#363c4b"/>
+<text class="d-name" x="31.0" y="71" font-size="13" fill="#e9ecf1">InputManager</text>
+<text class="d-sub" x="31.0" y="88" font-size="12" fill="#9aa2b0">クリック・カメラ操作</text>
+<rect class="d-box" x="184.0" y="52" width="156.0" height="46" fill="#151820" stroke="#363c4b"/>
+<text class="d-name" x="195.0" y="71" font-size="13" fill="#e9ecf1">HUD</text>
+<text class="d-sub" x="195.0" y="88" font-size="12" fill="#9aa2b0">クレジットの表示</text>
+<rect class="d-box" x="20.0" y="106" width="156.0" height="46" fill="#151820" stroke="#363c4b"/>
+<text class="d-name" x="31.0" y="125" font-size="13" fill="#e9ecf1">MonitorUI</text>
+<text class="d-sub" x="31.0" y="142" font-size="12" fill="#9aa2b0">筐体のモニター画面</text>
+<rect class="d-box" x="184.0" y="106" width="156.0" height="46" fill="#151820" stroke="#363c4b"/>
+<text class="d-name" x="195.0" y="125" font-size="13" fill="#e9ecf1">AudioManager</text>
+<text class="d-sub" x="195.0" y="142" font-size="12" fill="#9aa2b0">効果音を合成</text>
+<line class="d-line" x1="60" y1="157" x2="60" y2="183" stroke="#9aa2b0" stroke-width="1.25" marker-start="url(#gold-rush-arch-app-ah)" marker-end="url(#gold-rush-arch-app-ah)"/>
+<text class="d-flow" x="72" y="174.0" font-size="12" fill="#9aa2b0">EventBus（型つき）</text>
+<text class="d-tier" x="20" y="200" font-size="12" fill="#6b7382">ゲーム状態</text>
+<rect class="d-box" x="20.0" y="208" width="156.0" height="46" fill="#151820" stroke="#363c4b"/>
+<text class="d-name" x="31.0" y="227" font-size="13" fill="#e9ecf1">GameStateMachine</text>
+<text class="d-sub" x="31.0" y="244" font-size="12" fill="#9aa2b0">進行と演出の切替</text>
+<rect class="d-box" x="184.0" y="208" width="156.0" height="46" fill="#151820" stroke="#363c4b"/>
+<text class="d-name" x="195.0" y="227" font-size="13" fill="#e9ecf1">Economy</text>
+<text class="d-sub" x="195.0" y="244" font-size="12" fill="#9aa2b0">クレジット・JP 積立</text>
+<rect class="d-box" x="20.0" y="262" width="156.0" height="46" fill="#151820" stroke="#363c4b"/>
+<text class="d-name" x="31.0" y="281" font-size="13" fill="#e9ecf1">Board</text>
+<text class="d-sub" x="31.0" y="298" font-size="12" fill="#9aa2b0">すごろく 50 マス</text>
+<rect class="d-box" x="184.0" y="262" width="156.0" height="46" fill="#151820" stroke="#363c4b"/>
+<text class="d-name" x="195.0" y="281" font-size="13" fill="#e9ecf1">ミニゲーム</text>
+<text class="d-sub" x="195.0" y="298" font-size="12" fill="#9aa2b0">抽選ボウル・チンチロ</text>
+<line class="d-line" x1="60" y1="313" x2="60" y2="339" stroke="#9aa2b0" stroke-width="1.25" marker-start="url(#gold-rush-arch-app-ah)" marker-end="url(#gold-rush-arch-app-ah)"/>
+<text class="d-flow" x="72" y="330.0" font-size="12" fill="#9aa2b0">60Hz 固定ステップ・落下の通知</text>
+<text class="d-tier" x="20" y="356" font-size="12" fill="#6b7382">物理（Rapier）</text>
+<rect class="d-box" x="20.0" y="364" width="156.0" height="46" fill="#151820" stroke="#363c4b"/>
+<rect class="d-key" x="20.0" y="364" width="3" height="46" fill="#ef6fbf"/>
+<text class="d-name" x="31.0" y="383" font-size="13" fill="#e9ecf1">PhysicsWorld</text>
+<text class="d-sub" x="31.0" y="400" font-size="12" fill="#9aa2b0">Rapier（WASM）</text>
+<rect class="d-box" x="184.0" y="364" width="156.0" height="46" fill="#151820" stroke="#363c4b"/>
+<text class="d-name" x="195.0" y="383" font-size="13" fill="#e9ecf1">筐体・プッシャー</text>
+<text class="d-sub" x="195.0" y="400" font-size="12" fill="#9aa2b0">往復と横穴の寸法</text>
+<rect class="d-box" x="20.0" y="418" width="320" height="46" fill="#151820" stroke="#363c4b"/>
+<text class="d-name" x="31.0" y="437" font-size="13" fill="#e9ecf1">DiceTray</text>
+<text class="d-sub" x="31.0" y="454" font-size="12" fill="#9aa2b0">サイコロも実物理</text>
+<line class="d-line" x1="60" y1="469" x2="60" y2="495" stroke="#9aa2b0" stroke-width="1.25" marker-end="url(#gold-rush-arch-app-ah)"/>
+<text class="d-flow" x="72" y="486.0" font-size="12" fill="#9aa2b0">剛体の座標（描画は写すだけ）</text>
+<text class="d-tier" x="20" y="512" font-size="12" fill="#6b7382">描画（three.js）</text>
+<rect class="d-box" x="20.0" y="520" width="156.0" height="46" fill="#151820" stroke="#363c4b"/>
+<text class="d-name" x="31.0" y="539" font-size="13" fill="#e9ecf1">WebGLRenderer</text>
+<text class="d-sub" x="31.0" y="556" font-size="12" fill="#9aa2b0">three.js</text>
+<rect class="d-box" x="184.0" y="520" width="156.0" height="46" fill="#151820" stroke="#363c4b"/>
+<text class="d-name" x="195.0" y="539" font-size="13" fill="#e9ecf1">MedalPool</text>
+<text class="d-sub" x="195.0" y="556" font-size="12" fill="#9aa2b0">InstancedMesh</text>
+<rect class="d-box" x="20.0" y="574" width="156.0" height="46" fill="#151820" stroke="#363c4b"/>
+<text class="d-name" x="31.0" y="593" font-size="13" fill="#e9ecf1">PostFX</text>
+<text class="d-sub" x="31.0" y="610" font-size="12" fill="#9aa2b0">AO→Bloom→SMAA</text>
+<rect class="d-box" x="184.0" y="574" width="156.0" height="46" fill="#151820" stroke="#363c4b"/>
+<text class="d-name" x="195.0" y="593" font-size="13" fill="#e9ecf1">生成テクスチャ</text>
+<text class="d-sub" x="195.0" y="610" font-size="12" fill="#9aa2b0">Canvas で描くメダル</text>
+</svg>

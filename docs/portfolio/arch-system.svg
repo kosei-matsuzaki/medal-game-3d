@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 328" width="360" height="328" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<title>GOLD RUSH のシステム構成（開発と検証）</title>
+<defs><marker id="gold-rush-arch-system-ah" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path class="d-head" d="M0,0.5 L7.5,4 L0,7.5 z" fill="#9aa2b0"/></marker></defs>
+<rect class="d-bg" width="360" height="328" fill="#0f1116"/>
+<rect class="d-frame" x="8" y="112" width="344" height="98" fill="#0a0b0e" stroke="#232733"/>
+<text class="d-frame-label" x="342" y="127" text-anchor="end" font-size="12" fill="#6b7382">ブラウザ</text>
+<text class="d-tier" x="10" y="22" font-size="12" fill="#6b7382">開発</text>
+<rect class="d-box" x="10.0" y="30" width="166.0" height="46" fill="#151820" stroke="#363c4b"/>
+<text class="d-name" x="21.0" y="49" font-size="13" fill="#e9ecf1">tsc --noEmit</text>
+<text class="d-sub" x="21.0" y="66" font-size="12" fill="#9aa2b0">型を通してからビルド</text>
+<rect class="d-ext" x="184.0" y="30" width="166.0" height="46" fill="none" stroke="#363c4b" stroke-dasharray="4 3"/>
+<text class="d-name-ext" x="195.0" y="49" font-size="13" fill="#9aa2b0">Vite</text>
+<text class="d-sub" x="195.0" y="66" font-size="12" fill="#9aa2b0">開発サーバ・ビルド</text>
+<line class="d-line" x1="60" y1="81" x2="60" y2="107" stroke="#9aa2b0" stroke-width="1.25" marker-end="url(#gold-rush-arch-system-ah)"/>
+<text class="d-flow" x="72" y="98.0" font-size="12" fill="#9aa2b0">静的ファイル（dist/）</text>
+<text class="d-tier" x="20" y="146" font-size="12" fill="#6b7382">実行</text>
+<rect class="d-box" x="20.0" y="154" width="156.0" height="46" fill="#151820" stroke="#363c4b"/>
+<text class="d-name" x="31.0" y="173" font-size="13" fill="#e9ecf1">ゲーム本体</text>
+<text class="d-sub" x="31.0" y="190" font-size="12" fill="#9aa2b0">three.js + Rapier</text>
+<rect class="d-ext" x="184.0" y="154" width="156.0" height="46" fill="none" stroke="#363c4b" stroke-dasharray="4 3"/>
+<text class="d-name-ext" x="195.0" y="173" font-size="13" fill="#9aa2b0">localStorage</text>
+<text class="d-sub" x="195.0" y="190" font-size="12" fill="#9aa2b0">セーブ・版の移行</text>
+<line class="d-line" x1="60" y1="221" x2="60" y2="247" stroke="#9aa2b0" stroke-width="1.25" marker-start="url(#gold-rush-arch-system-ah)" marker-end="url(#gold-rush-arch-system-ah)"/>
+<text class="d-flow" x="72" y="238.0" font-size="12" fill="#9aa2b0">?debug のときだけ開く API</text>
+<text class="d-tier" x="10" y="264" font-size="12" fill="#6b7382">検証（Playwright）</text>
+<rect class="d-box" x="10.0" y="272" width="166.0" height="46" fill="#151820" stroke="#363c4b"/>
+<rect class="d-key" x="10.0" y="272" width="3" height="46" fill="#ef6fbf"/>
+<text class="d-name" x="21.0" y="291" font-size="13" fill="#e9ecf1">E2E 8 本</text>
+<text class="d-sub" x="21.0" y="308" font-size="12" fill="#9aa2b0">遷移・排出率・負荷</text>
+<rect class="d-box" x="184.0" y="272" width="166.0" height="46" fill="#151820" stroke="#363c4b"/>
+<text class="d-name" x="195.0" y="291" font-size="13" fill="#e9ecf1">turbo</text>
+<text class="d-sub" x="195.0" y="308" font-size="12" fill="#9aa2b0">描画せず物理を進める</text>
+</svg>
