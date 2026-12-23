@@ -1,33 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 328" width="360" height="328" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 400" width="360" height="400" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
 <title>GOLD RUSH のシステム構成（開発と検証）</title>
-<defs><marker id="gold-rush-arch-system-ah" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path class="d-head" d="M0,0.5 L7.5,4 L0,7.5 z" fill="#9aa2b0"/></marker></defs>
-<rect class="d-bg" width="360" height="328" fill="#0f1116"/>
-<rect class="d-frame" x="8" y="112" width="344" height="98" fill="#0a0b0e" stroke="#232733"/>
-<text class="d-frame-label" x="342" y="127" text-anchor="end" font-size="12" fill="#6b7382">ブラウザ</text>
-<text class="d-tier" x="10" y="22" font-size="12" fill="#6b7382">開発</text>
-<rect class="d-box" x="10.0" y="30" width="166.0" height="46" fill="#151820" stroke="#363c4b"/>
-<text class="d-name" x="21.0" y="49" font-size="13" fill="#e9ecf1">tsc --noEmit</text>
-<text class="d-sub" x="21.0" y="66" font-size="12" fill="#9aa2b0">型を通してからビルド</text>
-<rect class="d-ext" x="184.0" y="30" width="166.0" height="46" fill="none" stroke="#363c4b" stroke-dasharray="4 3"/>
-<text class="d-name-ext" x="195.0" y="49" font-size="13" fill="#9aa2b0">Vite</text>
-<text class="d-sub" x="195.0" y="66" font-size="12" fill="#9aa2b0">開発サーバ・ビルド</text>
-<line class="d-line" x1="60" y1="81" x2="60" y2="107" stroke="#9aa2b0" stroke-width="1.25" marker-end="url(#gold-rush-arch-system-ah)"/>
-<text class="d-flow" x="72" y="98.0" font-size="12" fill="#9aa2b0">静的ファイル（dist/）</text>
-<text class="d-tier" x="20" y="146" font-size="12" fill="#6b7382">実行</text>
-<rect class="d-box" x="20.0" y="154" width="156.0" height="46" fill="#151820" stroke="#363c4b"/>
-<text class="d-name" x="31.0" y="173" font-size="13" fill="#e9ecf1">ゲーム本体</text>
-<text class="d-sub" x="31.0" y="190" font-size="12" fill="#9aa2b0">three.js + Rapier</text>
-<rect class="d-ext" x="184.0" y="154" width="156.0" height="46" fill="none" stroke="#363c4b" stroke-dasharray="4 3"/>
-<text class="d-name-ext" x="195.0" y="173" font-size="13" fill="#9aa2b0">localStorage</text>
-<text class="d-sub" x="195.0" y="190" font-size="12" fill="#9aa2b0">セーブ・版の移行</text>
-<line class="d-line" x1="60" y1="221" x2="60" y2="247" stroke="#9aa2b0" stroke-width="1.25" marker-start="url(#gold-rush-arch-system-ah)" marker-end="url(#gold-rush-arch-system-ah)"/>
-<text class="d-flow" x="72" y="238.0" font-size="12" fill="#9aa2b0">?debug のときだけ開く API</text>
-<text class="d-tier" x="10" y="264" font-size="12" fill="#6b7382">検証（Playwright）</text>
-<rect class="d-box" x="10.0" y="272" width="166.0" height="46" fill="#151820" stroke="#363c4b"/>
-<rect class="d-key" x="10.0" y="272" width="3" height="46" fill="#ef6fbf"/>
-<text class="d-name" x="21.0" y="291" font-size="13" fill="#e9ecf1">E2E 8 本</text>
-<text class="d-sub" x="21.0" y="308" font-size="12" fill="#9aa2b0">遷移・排出率・負荷</text>
-<rect class="d-box" x="184.0" y="272" width="166.0" height="46" fill="#151820" stroke="#363c4b"/>
-<text class="d-name" x="195.0" y="291" font-size="13" fill="#e9ecf1">turbo</text>
-<text class="d-sub" x="195.0" y="308" font-size="12" fill="#9aa2b0">描画せず物理を進める</text>
+<defs><marker id="gold-rush-arch-system-ah" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0.5 L7.5,4 L0,7.5 z" fill="#9aa2b0"/></marker></defs>
+<rect class="d-bg" width="360" height="400" fill="#0f1116"/>
+<rect x="6" y="134" width="348" height="128" rx="10" fill="#e9ecf1" fill-opacity="0.035" stroke="#363c4b"/>
+<path transform="translate(15 140) scale(0.625)" d="M3 4.5h18v14H3zM3 8.5h18M6 6.5h1M8.5 6.5h1" fill="none" stroke="#9aa2b0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="36" y="152" font-size="12" font-weight="600" fill="#9aa2b0">ブラウザ</text>
+<rect x="6" y="6" width="348" height="92" rx="8" fill="#e39a4b" fill-opacity="0.09" stroke="#e39a4b" stroke-opacity="0.55"/>
+<text x="16" y="21" font-size="12" font-weight="600" fill="#e39a4b">開発</text>
+<rect x="14" y="28" width="163" height="62" rx="6" fill="#0a0b0e" stroke="#363c4b"/>
+<rect x="22" y="37" width="26" height="26" rx="6" fill="#e39a4b" fill-opacity="0.18"/>
+<path transform="translate(27 42) scale(0.667)" d="M1.125 0C.502 0 0 .502 0 1.125v21.75C0 23.498.502 24 1.125 24h21.75c.623 0 1.125-.502 1.125-1.125V1.125C24 .502 23.498 0 22.875 0zm17.363 9.75c.612 0 1.154.037 1.627.111a6.38 6.38 0 0 1 1.306.34v2.458a3.95 3.95 0 0 0-.643-.361 5.093 5.093 0 0 0-.717-.26 5.453 5.453 0 0 0-1.426-.2c-.3 0-.573.028-.819.086a2.1 2.1 0 0 0-.623.242c-.17.104-.3.229-.393.374a.888.888 0 0 0-.14.49c0 .196.053.373.156.529.104.156.252.304.443.444s.423.276.696.41c.273.135.582.274.926.416.47.197.892.407 1.266.628.374.222.695.473.963.753.268.279.472.598.614.957.142.359.214.776.214 1.253 0 .657-.125 1.21-.373 1.656a3.033 3.033 0 0 1-1.012 1.085 4.38 4.38 0 0 1-1.487.596c-.566.12-1.163.18-1.79.18a9.916 9.916 0 0 1-1.84-.164 5.544 5.544 0 0 1-1.512-.493v-2.63a5.033 5.033 0 0 0 3.237 1.2c.333 0 .624-.03.872-.09.249-.06.456-.144.623-.25.166-.108.29-.234.373-.38a1.023 1.023 0 0 0-.074-1.089 2.12 2.12 0 0 0-.537-.5 5.597 5.597 0 0 0-.807-.444 27.72 27.72 0 0 0-1.007-.436c-.918-.383-1.602-.852-2.053-1.405-.45-.553-.676-1.222-.676-2.005 0-.614.123-1.141.369-1.582.246-.441.58-.804 1.004-1.089a4.494 4.494 0 0 1 1.47-.629 7.536 7.536 0 0 1 1.77-.201zm-15.113.188h9.563v2.166H9.506v9.646H6.789v-9.646H3.375z" fill="#3178C6"/>
+<text x="54" y="47" font-size="13" font-weight="500" fill="#e9ecf1">tsc --noEmit</text>
+<text x="54" y="64" font-size="12" fill="#9aa2b0">型を通してから</text>
+<text x="54" y="78" font-size="12" fill="#9aa2b0">ビルド</text>
+<rect x="183" y="28" width="163" height="62" rx="6" fill="none" stroke="#363c4b" stroke-dasharray="4 3"/>
+<rect x="191" y="37" width="26" height="26" rx="6" fill="#9aa2b0" fill-opacity="0.12"/>
+<path transform="translate(196 42) scale(0.667)" d="M13.056 23.238a.57.57 0 0 1-1.02-.355v-5.202c0-.63-.512-1.143-1.144-1.143H5.148a.57.57 0 0 1-.464-.903l3.777-5.29c.54-.753 0-1.804-.93-1.804H.57a.574.574 0 0 1-.543-.746.6.6 0 0 1 .08-.157L5.008.78a.57.57 0 0 1 .467-.24h14.589a.57.57 0 0 1 .466.903l-3.778 5.29c-.54.755 0 1.806.93 1.806h5.745c.238 0 .424.138.513.322a.56.56 0 0 1-.063.603z" fill="#e9ecf1"/>
+<text x="223" y="47" font-size="13" font-weight="500" fill="#9aa2b0">Vite</text>
+<text x="223" y="64" font-size="12" fill="#9aa2b0">開発サーバ・ビルド</text>
+<line x1="180" y1="101" x2="180" y2="131" stroke="#9aa2b0" stroke-width="1.3" marker-end="url(#gold-rush-arch-system-ah)"/>
+<rect x="106.6" y="106" width="146.8" height="20" rx="10" fill="#151820" stroke="#363c4b"/>
+<text x="180" y="120" text-anchor="middle" font-size="12" fill="#9aa2b0">静的ファイル（dist/）</text>
+<rect x="14" y="162" width="332" height="92" rx="8" fill="#a283f0" fill-opacity="0.09" stroke="#a283f0" stroke-opacity="0.55"/>
+<text x="24" y="177" font-size="12" font-weight="600" fill="#a283f0">実行</text>
+<rect x="22" y="184" width="155" height="62" rx="6" fill="#0a0b0e" stroke="#363c4b"/>
+<rect x="30" y="193" width="26" height="26" rx="6" fill="#a283f0" fill-opacity="0.18"/>
+<path transform="translate(35 198) scale(0.667)" d="M3 4.5h18v14H3zM3 8.5h18M6 6.5h1M8.5 6.5h1" fill="none" stroke="#a283f0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="62" y="203" font-size="13" font-weight="500" fill="#e9ecf1">ゲーム本体</text>
+<text x="62" y="220" font-size="12" fill="#9aa2b0">three.js +</text>
+<text x="62" y="234" font-size="12" fill="#9aa2b0">Rapier</text>
+<rect x="183" y="184" width="155" height="62" rx="6" fill="none" stroke="#363c4b" stroke-dasharray="4 3"/>
+<rect x="191" y="193" width="26" height="26" rx="6" fill="#9aa2b0" fill-opacity="0.12"/>
+<path transform="translate(196 198) scale(0.667)" d="M4 6c0-1.7 3.6-3 8-3s8 1.3 8 3-3.6 3-8 3-8-1.3-8-3zM4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3" fill="none" stroke="#9aa2b0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="223" y="203" font-size="13" font-weight="500" fill="#9aa2b0">localStorage</text>
+<text x="223" y="220" font-size="12" fill="#9aa2b0">セーブ・版の移行</text>
+<line x1="180" y1="269" x2="180" y2="299" stroke="#9aa2b0" stroke-width="1.3" marker-start="url(#gold-rush-arch-system-ah)" marker-end="url(#gold-rush-arch-system-ah)"/>
+<rect x="91.7" y="274" width="176.6" height="20" rx="10" fill="#151820" stroke="#363c4b"/>
+<text x="180" y="288" text-anchor="middle" font-size="12" fill="#9aa2b0">?debug のときだけ開く API</text>
+<rect x="6" y="302" width="348" height="92" rx="8" fill="#e39a4b" fill-opacity="0.09" stroke="#e39a4b" stroke-opacity="0.55"/>
+<text x="16" y="317" font-size="12" font-weight="600" fill="#e39a4b">検証（Playwright）</text>
+<rect x="14" y="324" width="163" height="62" rx="6" fill="#0a0b0e" stroke="#ef6fbf" stroke-width="1.6"/>
+<rect x="22" y="333" width="26" height="26" rx="6" fill="#e39a4b" fill-opacity="0.18"/>
+<path transform="translate(27 338) scale(0.667)" d="M12 3a9 9 0 1 1 0 18 9 9 0 0 1 0-18zM8 12.2l2.8 2.8L16.2 9.5" fill="none" stroke="#e39a4b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="54" y="343" font-size="13" font-weight="500" fill="#e9ecf1">E2E 8 本</text>
+<text x="54" y="360" font-size="12" fill="#9aa2b0">遷移・排出率・負荷</text>
+<rect x="183" y="324" width="163" height="62" rx="6" fill="#0a0b0e" stroke="#363c4b"/>
+<rect x="191" y="333" width="26" height="26" rx="6" fill="#e39a4b" fill-opacity="0.18"/>
+<path transform="translate(196 338) scale(0.667)" d="M3 4.5h18v15H3zM7 9.5l3 2.5-3 2.5M12.5 15h4.5" fill="none" stroke="#e39a4b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="223" y="343" font-size="13" font-weight="500" fill="#e9ecf1">turbo</text>
+<text x="223" y="360" font-size="12" fill="#9aa2b0">描画せず物理を</text>
+<text x="223" y="374" font-size="12" fill="#9aa2b0">進める</text>
 </svg>
